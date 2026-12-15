@@ -41,7 +41,8 @@ I'm an Information Technology student at Dalat University, specializing in Compu
 | :--- | :--- |
 | [BEMS – AIoT Hybrid](https://github.com/ThuHime/BEMS-AIoT-Hybrid) | Team project: hybrid building energy monitoring for 20 rooms (1 physical meter and 19 simulated rooms) using ESP32-S3, InfluxDB and Grafana, with demand-response and forecasting components. My contribution focused on simulated energy data and the data ingestion pipeline. |
 | [IoT Labs](https://github.com/NLBLonk/IoT) | Hands-on embedded systems and IoT exercises with ESP32. |
-| LMS Analytics Dashboard | Academic team project: interactive dashboards for enrollment, assignments, quizzes and grades using Power BI and Tableau. |
+| LMS Analytics Dashboard | Academic team project: five interactive dashboards covering system overview, enrollment, assignments, quizzes and grades, built with Power BI and Tableau. |
+| Campus Network Design | Academic Cisco Packet Tracer project using a hierarchical core–distribution–access architecture, VLANs, LACP EtherChannel and Rapid PVST+. |
 | [Software-Defined Networking](https://github.com/NLBLonk/ChuyenDeMMT1_SDN) | Coursework exploring software-defined networking concepts. |
 | [Network Programming](https://github.com/NLBLonk/LapTrinhMang-NetworkProgramming) | Coursework and practice in network programming. |
 
