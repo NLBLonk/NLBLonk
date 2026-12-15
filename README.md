@@ -1,3 +1,4 @@
+<p align="center"><img src="https://user-images.githubusercontent.com/115386517/225841791-e6eb2fcf-6de1-45ec-a5e8-0c321f0af245.gif" alt="Profile banner"/></p>
 <h1 align="center">Hi there, I'm Long Nguyen 👋</h1>
 <p align="center">
   <strong>IT Student · Computer Networks · IoT & Data Analytics</strong>
@@ -13,12 +14,16 @@
 
 ## About me
 
+<img align="right" alt="Coding GIF" width="330" src="https://raw.githubusercontent.com/gist/i330z/76321b8be37cd29720bbaf781c09dbfa/raw/92cbc180c0d91f75a9cec806d6935fc94ff58a26/code.gif"/>
+
 I'm an Information Technology student at Dalat University, specializing in Computer Networks. I enjoy building practical systems, connecting devices, and turning raw data into meaningful insights.
 
 - **Networking:** Campus networks, routing and switching, SDN, and network programming.
 - **IoT & AIoT:** ESP32-based systems, energy monitoring, and time-series data.
 - **Data analytics:** Interactive dashboards with Power BI and Tableau.
 - **Currently exploring:** Virtualization, network automation, and intelligent connected systems.
+
+<br clear="both"/>
 
 ## Technologies & tools
 
