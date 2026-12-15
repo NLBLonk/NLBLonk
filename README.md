@@ -1,5 +1,5 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/115386517/225841791-e6eb2fcf-6de1-45ec-a5e8-0c321f0af245.gif" alt="Profile banner"/></p>
-<h1 align="center">Hi there, I'm Long Nguyen 👋</h1>
+<h1 align="center">Hi there, I'm Long Nguyen (Lonkkkk) 👋</h1>
 <p align="center">
   <strong>IT Student · Computer Networks · IoT & Data Analytics</strong>
 </p>
